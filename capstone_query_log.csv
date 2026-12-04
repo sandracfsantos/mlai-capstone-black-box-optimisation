@@ -1,0 +1,9 @@
+week,function,dimensions,observations_used,query_submitted,method,predicted_mean,predicted_std,best_output_before_query,returned_output,improved,note
+1,F1,2,10,"0.400000-0.460000",Space-filling (centre criteria),-0.000361,0.001082,7.71e-16,,,Outputs near zero; explore empty central area
+1,F2,2,10,"0.959999-0.140000",UCB beta 15 (Matern nu 1.5),0.260379,0.224369,0.611205,,,Exploration near max uncertainty; many peaks expected
+1,F3,3,15,"0.430000-0.350000-0.519999",UCB beta 1.96,-0.053903,0.073318,-0.034835,,,Balanced exploration and exploitation
+1,F4,4,30,"0.400000-0.433333-0.366666-0.466666",UCB beta 4.5 (Matern nu 1.5),-3.425245,2.279557,-4.025542,,,Highest uncertainty without a corner point
+1,F5,4,20,"0.866666-0.999999-0.999999-0.999999",UCB beta 10,471.104649,248.143791,1088.859618,,,Explore corner region the model points to
+1,F6,5,20,"0.133333-0.266666-0.400000-0.866666-0.000000",UCB beta 5,-0.941871,0.395493,-0.714265,,,Favour exploration while avoiding corners
+1,F7,6,30,"0.222222-0.222222-0.444444-0.222222-0.333333-0.888888",UCB beta 10,0.670602,0.281988,1.364968,,,Exploration around the best region
+1,F8,8,40,"0.056447-0.178900-0.022929-0.038786-0.796086-0.244341-0.163825-0.415031",UCB beta 1.96 in top-4 bounding box,10.177374,0.460806,9.598482,,,Search restricted to top-4 box (Perrone et al. 2019)
